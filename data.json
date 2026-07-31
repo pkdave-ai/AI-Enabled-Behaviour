@@ -1,0 +1,112 @@
+{
+  "site": {
+    "name": "PersonaLens AI",
+    "tagline": "AI-Powered Behavior Intelligence",
+    "description": "AI-powered personality and behavior analysis from digital profiles.",
+    "version": "1.0.0",
+    "url": "https://personalens.ai"
+  },
+  "hero": {
+    "title": "Understand Personality Through Digital Behavior",
+    "subtitle": "PersonaLens AI analyzes public digital footprints to reveal personality traits, communication styles, and behavioral patterns — helping teams hire smarter and connect better.",
+    "stats": [
+      { "value": "50K+", "label": "Profiles Analyzed" },
+      { "value": "94%", "label": "Accuracy Rate" },
+      { "value": "120+", "label": "Enterprise Clients" }
+    ],
+    "score": 92,
+    "metrics": [
+      { "trait": "Openness", "level": "High", "percent": 88 },
+      { "trait": "Conscientiousness", "level": "Moderate", "percent": 72 },
+      { "trait": "Extraversion", "level": "High", "percent": 91 },
+      { "trait": "Agreeableness", "level": "Moderate", "percent": 68 }
+    ]
+  },
+  "features": [
+    {
+      "id": "personality-profiling",
+      "icon": "fa-user-check",
+      "title": "Personality Profiling",
+      "description": "Map Big Five traits, DISC styles, and communication preferences from public digital activity."
+    },
+    {
+      "id": "behavioral-trends",
+      "icon": "fa-chart-line",
+      "title": "Behavioral Trends",
+      "description": "Track engagement patterns, posting frequency, and sentiment shifts over time."
+    },
+    {
+      "id": "privacy-first",
+      "icon": "fa-lock",
+      "title": "Privacy-First Design",
+      "description": "All analysis uses publicly available data with end-to-end encryption and GDPR compliance."
+    },
+    {
+      "id": "detailed-reports",
+      "icon": "fa-file-lines",
+      "title": "Detailed Reports",
+      "description": "Export PDF reports with trait breakdowns, team fit scores, and hiring recommendations."
+    },
+    {
+      "id": "team-compatibility",
+      "icon": "fa-users",
+      "title": "Team Compatibility",
+      "description": "Compare profiles side-by-side to predict collaboration dynamics and culture fit."
+    },
+    {
+      "id": "real-time-analysis",
+      "icon": "fa-bolt",
+      "title": "Real-Time Analysis",
+      "description": "Get results in under 30 seconds with our optimized inference pipeline."
+    }
+  ],
+  "workflow": [
+    { "step": 1, "title": "Input Profile", "description": "Paste a URL or username from any supported platform." },
+    { "step": 2, "title": "AI Processing", "description": "Our models analyze language, tone, and behavioral signals." },
+    { "step": 3, "title": "Generate Report", "description": "Receive a detailed personality and behavior breakdown." },
+    { "step": 4, "title": "Take Action", "description": "Use insights for hiring, sales outreach, or team building." }
+  ],
+  "platforms": [
+    { "id": "linkedin", "name": "LinkedIn" },
+    { "id": "twitter", "name": "Twitter / X" },
+    { "id": "email", "name": "Email" }
+  ],
+  "trustedTechnologies": [
+    "OpenAI",
+    "TensorFlow",
+    "PyTorch",
+    "Hugging Face",
+    "AWS",
+    "Google Cloud",
+    "Azure AI"
+  ],
+  "dashboard": {
+    "overallScore": 87,
+    "scoreChange": "+12%",
+    "stats": {
+      "profilesThisWeek": 248,
+      "avgConfidence": "91.4%",
+      "teamFitMatches": 36,
+      "reportsGenerated": 1024
+    },
+    "traitDistribution": [85, 62, 91, 74, 55, 78, 68]
+  },
+  "report": {
+    "title": "Communication Style Analysis",
+    "summary": "This individual demonstrates a direct, assertive communication style with high emotional intelligence. They respond well to data-driven arguments and prefer concise, structured conversations.",
+    "confidenceScore": 91
+  },
+  "navigation": {
+    "links": [
+      { "label": "Features", "href": "#features" },
+      { "label": "How It Works", "href": "#workflow" },
+      { "label": "Dashboard", "href": "#dashboard" },
+      { "label": "Reports", "href": "#report" }
+    ]
+  },
+  "footer": {
+    "product": ["Features", "Dashboard", "Reports", "Pricing"],
+    "company": ["About", "Careers", "Blog", "Contact"],
+    "legal": ["Privacy Policy", "Terms of Service", "GDPR", "Security"]
+  }
+}
